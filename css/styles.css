@@ -1,0 +1,257 @@
+:root {
+    --bs-body-bg: #2C3E50;
+    --bs-body-color: #F8F9FA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #2C3E50 !important;
+    color: #F8F9FA !important;
+    margin: 0;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #1E272C !important;
+    margin: 20px auto;
+    padding: 25px;
+    width: min(90%, 1100px);
+    border: 3px solid #E63946;
+    box-sizing: border-box;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 2.2rem;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+header nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+nav ol, nav ul {
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #E0E0E0;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #E63946;
+    color: #FFFFFF;
+}
+
+nav a:active {
+    transform: scale(0.98);
+}
+
+nav a[aria-current="page"] {
+    background-color: #E63946;
+    color: #FFFFFF;
+}
+
+/* Main */
+main {
+    background-color: #2C3E50 !important;
+    padding: 20px;
+}
+
+/* Secciones */
+#Yo, #Hobby, #multimedia, #galeria, #registro {
+    background-color: #1E272C !important;
+    color: #F8F9FA !important;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border: 3px solid #E63946;
+    box-sizing: border-box;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#Yo article {
+    background-color: #1E272C !important;
+    color: #F8F9FA !important;
+}
+
+section h2 {
+    color: #FFFFFF;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+p, li, label {
+    color: #E0E0E0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#Yo p {
+    text-align: justify;
+}
+
+/* Imágenes */
+#Yo img, #Hobby img, #galeria img {
+    border-radius: 8px;
+    border: 2px solid #E63946;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+#galeria img {
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 16 / 9;
+}
+
+/* Detalles y Acordeón */
+details {
+    margin: 20px 0;
+    padding: 10px;
+    border: 2px solid #E63946;
+    border-radius: 6px;
+    background-color: #161D22;
+    width: 80%;
+}
+
+summary {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #E63946;
+    cursor: pointer;
+}
+
+/* Botón de enlace a plataformas */
+.link-plataformas {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.link-plataformas a {
+    display: inline-block;
+    background: #E63946;
+    color: #FFFFFF;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.link-plataformas a:hover {
+    background: #FFFFFF;
+    color: #1E272C;
+}
+
+/* Registro y Formulario */
+#registro fieldset {
+    background-color: #1E272C !important;
+    border: none;
+    color: #F8F9FA !important;
+}
+
+#registro form {
+    background-color: transparent !important;
+}
+
+#registro label, 
+#registro legend, 
+#registro h2, 
+#registro p {
+    color: #F8F9FA !important;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #4A5568;
+    background-color: #161D22 !important;
+    color: #FFFFFF !important;
+}
+
+button[type="submit"] {
+    background-color: #E63946;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #FFFFFF;
+    color: #1E272C;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #E0E0E0;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    header, #Yo, #Hobby, #multimedia, #galeria, #registro {
+        width: 95%;
+        padding: 15px;
+    }
+
+    nav ol, nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
